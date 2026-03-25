@@ -44,7 +44,7 @@ lib/
 
 ```
 git clone https://github.com/ayanh786/animation_implicit_explicit.git
-cd https://github.com/ayanh786/animation_implicit_explicit.git
+cd animation_implicit_explicit
 ```
 
 2. Install dependencies:
