@@ -43,8 +43,8 @@ lib/
 1. Clone the repository:
 
 ```
-git clone <your-repo-link>
-cd <repo-name>
+git clone https://github.com/ayanh786/animation_implicit_explicit.git
+cd https://github.com/ayanh786/animation_implicit_explicit.git
 ```
 
 2. Install dependencies:
